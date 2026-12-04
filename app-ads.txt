@@ -1,3 +1,4 @@
 google.com, pub-1932681976505203, DIRECT, f08c47fec0942fa0
 vungle.com, 6b12d356a7e37d67ef9b946e, DIRECT, c107d686becd2d77
 inmobi.com, 733fe6213cff41cd92885b215d046348, DIRECT, 83e75a7ae333ca9d
+chartboost.com, 6b12eb3d36f2aafa9416231c, DIRECT
